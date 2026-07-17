@@ -1,0 +1,6 @@
+{
+  "name": "Silvestre Marcenaria",
+  "description": "Landing page moderna e responsiva para a Silvestre Marcenaria, contendo portfólio interativo de projetos, depoimentos de clientes, formulário de orçamento com qualificação inteligente de leads e painel administrativo intuitivo para gestão de conteúdo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
